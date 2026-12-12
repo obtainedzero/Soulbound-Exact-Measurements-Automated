@@ -1,0 +1,30 @@
+{
+  "id": "soulbound-exact-measurement",
+  "title": "Soulbound: Exact Range and Movement",
+  "description": "Automates the Exact Range and Movement variant rules for Warhammer Age of Sigmar: Soulbound: weapon range bands, 15-foot zone spells, area traits and movement colouring with action labels.",
+  "version": "0.9.0",
+  "authors": [
+    {
+      "name": "Syn"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "age-of-sigmar-soulbound",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js",
+    "scripts/areas.js"
+  ],
+  "styles": [
+    "styles/ruler.css"
+  ]
+}

@@ -1,0 +1,14 @@
+/* Movement action badge shown on the token ruler label */
+.waypoint-label.sb-labelled .sb-phase {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.45em;
+  border: 1px solid var(--sb-colour);
+  border-radius: 3px;
+  background: rgb(0 0 0 / 0.45);
+  color: var(--sb-colour);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
